@@ -5,11 +5,11 @@ class MongodbCommunityAT80 < Formula
   # frozen_string_literal: true
 
   if Hardware::CPU.intel?
-    url "https://fastdl.mongodb.org/osx/mongodb-macos-x86_64-8.0.38.tgz"
-    sha256 "2ae70efb0aaa182477a96f5dc9062ec03d048cf98528d87c20328219020c14c1"
+    url "https://fastdl.mongodb.org/osx/mongodb-macos-x86_64-8.0.40.tgz"
+    sha256 "bb835285f84ad9e477c2272e8a33a0772941739a9174f02717047f9f8ea1060b"
   else
-    url "https://fastdl.mongodb.org/osx/mongodb-macos-arm64-8.0.38.tgz"
-    sha256 "5c372533187a7789b6b2f4d7856f0651557dfbed572dbe5f4c23f43578fc74df"
+    url "https://fastdl.mongodb.org/osx/mongodb-macos-arm64-8.0.40.tgz"
+    sha256 "fce61aed3543cbd0cf1578130742b2df21d384bc7ceae3a310f2109c716bf015"
   end
 
   option "with-enable-test-commands", "Configures MongoDB to allow test commands such as failpoints"
