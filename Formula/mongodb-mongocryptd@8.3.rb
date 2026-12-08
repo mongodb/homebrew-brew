@@ -3,11 +3,11 @@ class MongodbMongocryptdAT83 < Formula
   homepage "https://www.mongodb.com/"
 
   if Hardware::CPU.intel?
-    url "https://downloads.mongodb.com/osx/mongodb-cryptd-macos-x86_64-enterprise-8.3.17.tgz"
-    sha256 "e7ae1f61a245f52adc993202498913df34c5c811c4362bd20b838211d1eba682"
+    url "https://downloads.mongodb.com/osx/mongodb-cryptd-macos-x86_64-enterprise-8.3.18.tgz"
+    sha256 "178cf3b4b9f233ada527a3a50dc62b2741b9e20fd848af2ef785b2c59c790798"
   else
-    url "https://downloads.mongodb.com/osx/mongodb-cryptd-macos-arm64-enterprise-8.3.17.tgz"
-    sha256 "c122aaa4f266dec2c6af0247ab87ec946c2efb00ae0554e35dd930c67caf572d"
+    url "https://downloads.mongodb.com/osx/mongodb-cryptd-macos-arm64-enterprise-8.3.18.tgz"
+    sha256 "4f295b2a5435cae6edb6b20d0ce04d3833935d186df7bef4cfa02cd1b5a189fa"
   end
   license "MongoDB Customer Agreement"
 
