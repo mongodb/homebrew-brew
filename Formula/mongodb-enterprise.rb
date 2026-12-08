@@ -5,11 +5,11 @@ class MongodbEnterprise < Formula
   # frozen_string_literal: true
   #
   if Hardware::CPU.intel?
-    url "https://downloads.mongodb.com/osx/mongodb-macos-x86_64-enterprise-9.0.8.tgz"
-    sha256 "bdc452707a1375e804f3f7651666d4bf329d37e359aa58ab9c70da631d2234f0"
+    url "https://downloads.mongodb.com/osx/mongodb-macos-x86_64-enterprise-9.0.9.tgz"
+    sha256 "4303c4501c255534fbcb46c532eed2243092c2a18ebdda9b6e785c9d2922ced4"
   else
-    url "https://downloads.mongodb.com/osx/mongodb-macos-arm64-enterprise-9.0.8.tgz"
-    sha256 "74ee4b12854255c6fdb37c6e919b175d3fd8aac1eb7d5e57c50794a23efda092"
+    url "https://downloads.mongodb.com/osx/mongodb-macos-arm64-enterprise-9.0.9.tgz"
+    sha256 "71fdb4c3c2516ef57479cb8f752f7403bce410b55e9d0bf73f11d93e2c8778f5"
   end
 
   license "MongoDB Customer Agreement"
